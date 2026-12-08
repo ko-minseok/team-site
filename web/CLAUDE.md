@@ -57,8 +57,8 @@ export default function 페이지명Page() {
 
 ## 이미지
 
-- `public/` 에 넣은 파일은 `/파일명` 으로 접근 가능
-- Next.js `<Image>` 컴포넌트 사용 (자동 최적화)
+- `public/` 에 넣은 파일은 `<Image src="/파일명" />` 으로 씀 — 배포 주소의 `/team-site` 는 `image-loader.ts` 가 자동으로 붙임
+- 이미지는 꼭 Next.js `<Image>` 컴포넌트로 (`<img>` 나 CSS `url()` 은 배포 사이트에서 깨짐)
 
 ---
 
